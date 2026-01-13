@@ -24,8 +24,6 @@ Yksinkertainen Android-sovellus, joka laskee käyttäjän **painoindeksin (BMI)*
 
 ## Ajaminen
 
-## Ajaminen
-
 1. Kloonaa repositorio:
     ```bash
     git clone https://github.com/LariLepisto/Painoindeksi.git
